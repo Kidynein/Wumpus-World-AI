@@ -1,0 +1,4 @@
+Requirements
+------------
+- Python 3.8 or higher
+- Pygame library (install with: pip install pygame)

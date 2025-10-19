@@ -1,0 +1,9 @@
+Map Size: 5
+Wumpus Count: 1
+Pit Probability: 0.09
+Map Matrix:
+A..W.
+.P...
+.....
+...GP
+..P..
